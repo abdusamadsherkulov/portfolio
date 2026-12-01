@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import Cursor from "@/components/Cursor";
 import ServiceWorker from "@/components/ServiceWorker";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Cursor />
         <ServiceWorker />
         {children}
+        <Analytics />
       </body>
     </html>
   );
