@@ -6,6 +6,7 @@ import ScrollProgress from "@/components/ScrollProgress";
 import NavLinks from "@/components/NavLinks";
 import CopyEmail from "@/components/CopyEmail";
 import TechBars from "@/components/TechBars";
+import ResumeButton from "@/components/ResumeButton";
 
 const nav = ["projects", "about", "certificates", "contact"];
 
@@ -59,6 +60,7 @@ export default function Home() {
             >
               View work
             </a>
+            <ResumeButton />
             <a
               href="#contact"
               className="rounded-full border border-neutral-300 px-6 py-3 text-sm font-medium transition hover:bg-neutral-100 dark:border-neutral-700 dark:hover:bg-neutral-900"
